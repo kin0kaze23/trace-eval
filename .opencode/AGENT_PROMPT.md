@@ -57,7 +57,7 @@ _CAPABILITY_HINTS = {
 - Do NOT change the JSON output shape beyond appending the new action objects to the existing `top_actions` list.
 
 **When done:**
-1. Run `trace-eval run examples/claude_code_real.jsonl --format json` and verify the new action appears if the trace contains missing-tool patterns (it may not; test with a synthetic fixture instead).
+1. Run `trace-eval run examples/claude_code_good.jsonl --format json` and verify the new action appears if the trace contains missing-tool patterns (it may not; test with a synthetic fixture instead).
 2. Add a fixture `tests/fixtures/trace_missing_vercel.jsonl` if needed.
 3. Open PR against `main` with clear before/after examples.
 4. Wait for owner approval. Do not merge yourself.

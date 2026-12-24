@@ -31,7 +31,7 @@ This evaluates the supplied session file and fails the job if the score is below
 
 ```yaml
 - name: Check trace quality
-  run: trace-eval ci examples/claude_code_real.jsonl --min-score 80
+  run: trace-eval ci examples/claude_code_good.jsonl --min-score 80
 ```
 
 ### Auto-locate: Gate on the most recent trace
